@@ -1,0 +1,8 @@
+[install]
+# Configuration for bun install
+
+[test]
+# Configuration for bun test
+
+[run]
+# Configuration for bun run
